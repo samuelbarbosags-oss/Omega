@@ -1,2 +1,2 @@
 # Omega
-Evolution getting better today is tomorrows, upgraded version of you
+Evolution - Getting better today is tomorrows upgraded version of you.
